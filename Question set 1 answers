@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sources of Air Pollution and Classification of Pollutants</title>
+<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(to right, #eef2f3, #dfe9f3);
+        margin: 0;
+        padding: 0;
+        line-height: 1.7;
+        color: #2c3e50;
+    }
+    .container {
+        width: 85%;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+        color: #1a5276;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    h2 {
+        margin-top: 30px;
+        border-bottom: 2px solid #d6eaf8;
+        padding-bottom: 8px;
+    }
+    p {
+        text-align: justify;
+        margin-bottom: 15px;
+    }
+    ul {
+        margin-left: 20px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+    table, th, td {
+        border: 1px solid #d5dbdb;
+    }
+    th {
+        background-color: #1a5276;
+        color: white;
+        padding: 12px;
+        text-align: center;
+    }
+    td {
+        padding: 12px;
+        text-align: justify;
+    }
+    tr:nth-child(even) {
+        background-color: #f2f6f9;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Sources of Air Pollution and Classification of Pollutants</h1>
+
+<h2>Introduction</h2>
+<p>
+Air pollution refers to the presence of undesirable solid, liquid, or gaseous substances in the atmosphere at concentrations sufficient to cause adverse effects on living organisms, materials, and the environment. The Earth's atmosphere, primarily composed of nitrogen (78%) and oxygen (21%), becomes contaminated when foreign substances alter its natural composition and physicochemical properties. Air pollutants originate from a wide range of natural and anthropogenic sources.
+</p>
+
+<h2>Sources of Air Pollution</h2>
+
+<h3>1. Natural Sources</h3>
+<p>
+Natural processes contribute significantly to atmospheric pollution. These sources are independent of human activities but may intensify due to environmental changes.
+</p>
+<ul>
+    <li><strong>Volcanic Eruptions:</strong> Emit large quantities of sulfur dioxide (SO₂), hydrogen sulfide (H₂S), ash particles, and other volcanic gases into the troposphere and stratosphere.</li>
+    <li><strong>Forest Fires:</strong> Release carbon monoxide (CO), nitrogen oxides (NOₓ), particulate matter (PM), and volatile organic compounds (VOCs).</li>
+    <li><strong>Dust Storms:</strong> Wind-driven soil particles increase the concentration of suspended particulate matter (SPM) in the atmosphere.</li>
+    <li><strong>Biological Decay:</strong> Decomposition of organic matter generates methane (CH₄) and other greenhouse gases.</li>
+    <li><strong>Sea Spray:</strong> Introduces salt particles and aerosols into coastal atmospheres.</li>
+</ul>
+
+<h3>2. Anthropogenic (Man-made) Sources</h3>
+<p>
+Anthropogenic activities are the predominant contributors to modern air pollution. Industrialization, urbanization, and fossil fuel combustion are primary drivers.
+</p>
+<ul>
+    <li><strong>Combustion of Fossil Fuels:</strong> Burning coal, petroleum, and natural gas in thermal power plants and vehicles emits CO₂, CO, SO₂, NOₓ, and particulate matter.</li>
+    <li><strong>Automobile Emissions:</strong> Internal combustion engines release hydrocarbons (HCs), nitrogen oxides, carbon monoxide, and fine particulates (PM₂.₅ and PM₁₀).</li>
+    <li><strong>Industrial Processes:</strong> Metallurgical operations, cement manufacturing, and chemical industries emit toxic gases and heavy metals such as lead (Pb) and mercury (Hg).</li>
+    <li><strong>Agricultural Activities:</strong> Use of nitrogenous fertilizers releases ammonia (NH₃); livestock farming produces methane.</li>
+    <li><strong>Waste Incineration:</strong> Burning municipal and biomedical waste emits dioxins, furans, and other hazardous air pollutants.</li>
+    <li><strong>Construction Activities:</strong> Generate dust and suspended particulate matter.</li>
+</ul>
+
+<h2>Primary and Secondary Pollutants</h2>
+
+<h3>Primary Pollutants</h3>
+<p>
+Primary pollutants are substances that are emitted directly into the atmosphere from identifiable sources in their original harmful form. Their concentration depends largely on emission rates and atmospheric dispersion mechanisms.
+</p>
+<ul>
+    <li>Carbon Monoxide (CO)</li>
+    <li>Sulfur Dioxide (SO₂)</li>
+    <li>Nitrogen Oxides (NO and NO₂)</li>
+    <li>Particulate Matter (PM₁₀ and PM₂.₅)</li>
+    <li>Volatile Organic Compounds (VOCs)</li>
+    <li>Lead (Pb)</li>
+</ul>
+
+<h3>Secondary Pollutants</h3>
+<p>
+Secondary pollutants are not emitted directly. Instead, they are formed in the atmosphere through complex photochemical and physicochemical reactions involving primary pollutants. These reactions are often catalyzed by solar radiation and atmospheric moisture.
+</p>
+<ul>
+    <li>Ozone (O₃) formed by photochemical reactions between NOₓ and VOCs</li>
+    <li>Peroxyacetyl Nitrate (PAN)</li>
+    <li>Sulfuric Acid (H₂SO₄) formed from oxidation of SO₂</li>
+    <li>Nitric Acid (HNO₃)</li>
+    <li>Secondary Organic Aerosols (SOAs)</li>
+</ul>
+
+<h2>Distinction Between Primary and Secondary Pollutants</h2>
+
+<table>
+    <tr>
+        <th>Basis of Difference</th>
+        <th>Primary Pollutants</th>
+        <th>Secondary Pollutants</th>
+    </tr>
+    <tr>
+        <td>Definition</td>
+        <td>Emitted directly from natural or anthropogenic sources.</td>
+        <td>Formed in the atmosphere through chemical reactions.</td>
+    </tr>
+    <tr>
+        <td>Formation Process</td>
+        <td>Direct emission without transformation.</td>
+        <td>Result of photochemical or oxidation reactions.</td>
+    </tr>
+    <tr>
+        <td>Examples</td>
+        <td>CO, SO₂, NOₓ, PM, VOCs.</td>
+        <td>O₃, PAN, H₂SO₄, HNO₃.</td>
+    </tr>
+    <tr>
+        <td>Dependence on Sunlight</td>
+        <td>Not necessarily dependent on sunlight.</td>
+        <td>Often dependent on solar radiation.</td>
+    </tr>
+    <tr>
+        <td>Environmental Impact</td>
+        <td>Cause direct toxicity and respiratory issues.</td>
+        <td>Contribute to smog formation, acid rain, and oxidative stress.</td>
+    </tr>
+</table>
+
+<h2>Conclusion</h2>
+<p>
+Air pollution arises from diverse natural and anthropogenic sources, significantly altering atmospheric chemistry and ecological balance. Primary pollutants are directly emitted substances, whereas secondary pollutants are formed through atmospheric reactions involving primary emissions. Understanding the distinction between these categories is essential for effective environmental monitoring, pollution control strategies, and sustainable atmospheric management.
+</p>
+
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Major Criteria Air Pollutants and Their Health Impacts</title>
+<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(to right, #f4f7f9, #e8f0f6);
+        margin: 0;
+        padding: 0;
+        line-height: 1.8;
+        color: #2c3e50;
+    }
+    .container {
+        width: 85%;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+    h1, h2 {
+        color: #154360;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    h2 {
+        margin-top: 30px;
+        border-bottom: 2px solid #d4e6f1;
+        padding-bottom: 6px;
+    }
+    p {
+        text-align: justify;
+        margin-bottom: 15px;
+    }
+    ul {
+        margin-left: 20px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+    table, th, td {
+        border: 1px solid #d5d8dc;
+    }
+    th {
+        background-color: #1b4f72;
+        color: #ffffff;
+        padding: 12px;
+        text-align: center;
+    }
+    td {
+        padding: 12px;
+        text-align: justify;
+    }
+    tr:nth-child(even) {
+        background-color: #f2f4f4;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Major Criteria Air Pollutants and Their Health Impacts</h1>
+
+<h2>Introduction</h2>
+<p>
+Criteria air pollutants are those atmospheric contaminants for which regulatory standards have been established due to their widespread occurrence and significant adverse effects on public health and the environment. These pollutants are monitored under national ambient air quality standards (NAAQS) and serve as indicators of overall air quality. Their presence above permissible limits can lead to acute and chronic health disorders, particularly affecting the respiratory and cardiovascular systems.
+</p>
+
+<h2>Major Criteria Air Pollutants</h2>
+
+<h3>1. Particulate Matter (PM<sub>10</sub> and PM<sub>2.5</sub>)</h3>
+<p>
+Particulate matter consists of microscopic solid particles and liquid droplets suspended in the atmosphere. PM<sub>10</sub> includes particles with a diameter ≤10 micrometers, while PM<sub>2.5</sub> includes fine particles ≤2.5 micrometers. These particles originate from combustion processes, industrial emissions, vehicular exhaust, construction activities, and natural sources such as dust storms.
+</p>
+<ul>
+    <li><strong>Health Impacts:</strong> Fine particles penetrate deep into the alveolar region of the lungs, causing inflammation, reduced pulmonary function, chronic bronchitis, asthma exacerbation, and increased risk of myocardial infarction and stroke.</li>
+</ul>
+
+<h3>2. Sulfur Dioxide (SO<sub>2</sub>)</h3>
+<p>
+Sulfur dioxide is a colorless, pungent gas primarily produced from the combustion of sulfur-containing fossil fuels such as coal and petroleum in thermal power plants and refineries.
+</p>
+<ul>
+    <li><strong>Health Impacts:</strong> Causes bronchoconstriction, irritation of mucous membranes, aggravation of asthma, and contributes to the formation of acid rain (via sulfuric acid formation).</li>
+</ul>
+
+<h3>3. Nitrogen Oxides (NO<sub>x</sub>)</h3>
+<p>
+Nitrogen oxides, mainly nitric oxide (NO) and nitrogen dioxide (NO<sub>2</sub>), are generated from high-temperature combustion processes in vehicles and power plants.
+</p>
+<ul>
+    <li><strong>Health Impacts:</strong> Induces airway inflammation, reduces lung function, increases susceptibility to respiratory infections, and participates in photochemical smog formation.</li>
+</ul>
+
+<h3>4. Carbon Monoxide (CO)</h3>
+<p>
+Carbon monoxide is a colorless, odorless gas formed due to incomplete combustion of carbon-containing fuels.
+</p>
+<ul>
+    <li><strong>Health Impacts:</strong> Binds with hemoglobin to form carboxyhemoglobin (COHb), reducing oxygen transport capacity of blood, leading to hypoxia, dizziness, headache, and in severe cases, fatality.</li>
+</ul>
+
+<h3>5. Ozone (O<sub>3</sub>) – Ground Level</h3>
+<p>
+Tropospheric ozone is a secondary pollutant formed through photochemical reactions between nitrogen oxides and volatile organic compounds under sunlight.
+</p>
+<ul>
+    <li><strong>Health Impacts:</strong> Causes oxidative stress in lung tissues, chest tightness, coughing, airway inflammation, and long-term pulmonary damage.</li>
+</ul>
+
+<h3>6. Lead (Pb)</h3>
+<p>
+Lead is a toxic heavy metal previously emitted from leaded gasoline and still released from certain industrial processes, battery manufacturing, and metal smelting.
+</p>
+<ul>
+    <li><strong>Health Impacts:</strong> Neurotoxic effects, particularly in children, including cognitive impairment, reduced IQ, behavioral disorders, anemia, and renal dysfunction.</li>
+</ul>
+
+<h2>Summary Table of Health Effects</h2>
+
+<table>
+    <tr>
+        <th>Pollutant</th>
+        <th>Primary Target Organ/System</th>
+        <th>Major Health Consequences</th>
+    </tr>
+    <tr>
+        <td>Particulate Matter (PM2.5, PM10)</td>
+        <td>Respiratory & Cardiovascular</td>
+        <td>Asthma, COPD, heart disease, stroke</td>
+    </tr>
+    <tr>
+        <td>Sulfur Dioxide (SO2)</td>
+        <td>Respiratory System</td>
+        <td>Bronchitis, airway irritation</td>
+    </tr>
+    <tr>
+        <td>Nitrogen Oxides (NOx)</td>
+        <td>Respiratory System</td>
+        <td>Lung inflammation, infections</td>
+    </tr>
+    <tr>
+        <td>Carbon Monoxide (CO)</td>
+        <td>Circulatory System</td>
+        <td>Hypoxia, cardiovascular stress</td>
+    </tr>
+    <tr>
+        <td>Ozone (O3)</td>
+        <td>Respiratory System</td>
+        <td>Oxidative lung injury</td>
+    </tr>
+    <tr>
+        <td>Lead (Pb)</td>
+        <td>Nervous System</td>
+        <td>Neurotoxicity, developmental delay</td>
+    </tr>
+</table>
+
+<h2>Conclusion</h2>
+<p>
+Major criteria air pollutants represent the most significant atmospheric contaminants affecting human health on a global scale. Their toxicological effects range from mild respiratory irritation to severe cardiovascular and neurological disorders. Continuous environmental monitoring, implementation of emission control technologies, and adherence to ambient air quality standards are essential to mitigate their adverse impacts and safeguard public health.
+</p>
+
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Indoor Air Pollution: Sources and Adverse Effects on Human Health</title>
+<style>
+    body{
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(to right, #eef3f8, #ddeaf5);
+        margin:0;
+        padding:0;
+        line-height:1.8;
+        color:#2c3e50;
+    }
+    .container{
+        width:85%;
+        margin:40px auto;
+        background:#ffffff;
+        padding:40px;
+        border-radius:12px;
+        box-shadow:0 6px 20px rgba(0,0,0,0.08);
+    }
+    h1,h2{
+        color:#1a5276;
+    }
+    h1{
+        text-align:center;
+        margin-bottom:25px;
+    }
+    h2{
+        margin-top:30px;
+        border-bottom:2px solid #d4e6f1;
+        padding-bottom:6px;
+    }
+    p{
+        text-align:justify;
+        margin-bottom:15px;
+    }
+    ul{
+        margin-left:20px;
+    }
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:20px;
+    }
+    table, th, td{
+        border:1px solid #d5d8dc;
+    }
+    th{
+        background-color:#1b4f72;
+        color:white;
+        padding:12px;
+        text-align:center;
+    }
+    td{
+        padding:12px;
+        text-align:justify;
+    }
+    tr:nth-child(even){
+        background-color:#f4f6f7;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Indoor Air Pollution: Sources and Adverse Effects on Human Health</h1>
+
+<h2>Introduction</h2>
+<p>
+Indoor air pollution refers to the contamination of air within enclosed environments such as homes, offices, schools, and commercial buildings. Since individuals spend approximately 80–90% of their time indoors, the quality of indoor air significantly influences overall health and well-being. Indoor air pollutants may accumulate at higher concentrations than outdoor pollutants due to inadequate ventilation, limited air exchange, and continuous emission from indoor sources.
+</p>
+
+<h2>Major Sources of Indoor Air Pollution</h2>
+
+<h3>1. Combustion Sources</h3>
+<p>
+Incomplete combustion of solid fuels such as coal, wood, crop residues, dung cakes, and kerosene used for cooking and heating releases harmful pollutants.
+</p>
+<ul>
+<li>Carbon Monoxide (CO)</li>
+<li>Nitrogen Oxides (NO<sub>x</sub>)</li>
+<li>Sulfur Dioxide (SO<sub>2</sub>)</li>
+<li>Particulate Matter (PM<sub>2.5</sub>, PM<sub>10</sub>)</li>
+<li>Polycyclic Aromatic Hydrocarbons (PAHs)</li>
+</ul>
+
+<h3>2. Tobacco Smoke</h3>
+<p>
+Environmental tobacco smoke (ETS), also known as secondhand smoke, contains thousands of chemicals including nicotine, benzene, formaldehyde, and carcinogenic compounds. It is a major indoor air contaminant in residential and public indoor settings.
+</p>
+
+<h3>3. Building Materials and Furnishings</h3>
+<p>
+Modern construction materials, paints, adhesives, varnishes, carpets, plywood, and synthetic furniture emit Volatile Organic Compounds (VOCs) such as formaldehyde, toluene, and xylene through a process known as off-gassing.
+</p>
+
+<h3>4. Biological Contaminants</h3>
+<p>
+Indoor environments may harbor biological pollutants including:
+</p>
+<ul>
+<li>Mold spores and fungi</li>
+<li>Bacteria and viruses</li>
+<li>Dust mites</li>
+<li>Pet dander</li>
+<li>Pollen</li>
+</ul>
+<p>
+These are commonly associated with dampness, poor sanitation, and inadequate ventilation.
+</p>
+
+<h3>5. Household Chemicals and Cleaning Agents</h3>
+<p>
+Aerosols, disinfectants, insecticides, air fresheners, and solvents release reactive gases and VOCs that degrade indoor air quality.
+</p>
+
+<h3>6. Radon Gas</h3>
+<p>
+Radon (Rn) is a naturally occurring radioactive gas formed from the decay of uranium in soil and rocks. It can seep into buildings through cracks in foundations and accumulate in poorly ventilated areas.
+</p>
+
+<h2>Adverse Effects on Human Health</h2>
+
+<h3>1. Respiratory Disorders</h3>
+<ul>
+<li>Bronchial asthma and chronic obstructive pulmonary disease (COPD)</li>
+<li>Acute respiratory infections (especially in children)</li>
+<li>Chronic bronchitis</li>
+<li>Reduced pulmonary function</li>
+</ul>
+
+<h3>2. Cardiovascular Effects</h3>
+<p>
+Fine particulate matter and carbon monoxide exposure may increase blood pressure, promote atherosclerosis, and elevate the risk of myocardial infarction and stroke.
+</p>
+
+<h3>3. Neurological Effects</h3>
+<p>
+Exposure to carbon monoxide and certain VOCs may lead to headache, dizziness, cognitive impairment, fatigue, and in severe cases, loss of consciousness due to hypoxia.
+</p>
+
+<h3>4. Carcinogenic Effects</h3>
+<p>
+Long-term exposure to radon, benzene, formaldehyde, and tobacco smoke significantly increases the risk of lung cancer and other malignancies.
+</p>
+
+<h3>5. Allergic and Immunological Reactions</h3>
+<ul>
+<li>Allergic rhinitis</li>
+<li>Skin irritation and dermatitis</li>
+<li>Eye irritation and conjunctivitis</li>
+</ul>
+
+<h2>Summary Table</h2>
+
+<table>
+<tr>
+<th>Source</th>
+<th>Major Pollutants</th>
+<th>Health Effects</th>
+</tr>
+<tr>
+<td>Biomass combustion</td>
+<td>CO, PM2.5, NOx</td>
+<td>Asthma, COPD, hypoxia</td>
+</tr>
+<tr>
+<td>Tobacco smoke</td>
+<td>Nicotine, PAHs, VOCs</td>
+<td>Lung cancer, respiratory illness</td>
+</tr>
+<tr>
+<td>Building materials</td>
+<td>Formaldehyde, VOCs</td>
+<td>Eye/throat irritation, headaches</td>
+</tr>
+<tr>
+<td>Biological agents</td>
+<td>Mold, dust mites</td>
+<td>Allergies, infections</td>
+</tr>
+<tr>
+<td>Radon gas</td>
+<td>Radioactive particles</td>
+<td>Lung cancer</td>
+</tr>
+</table>
+
+<h2>Conclusion</h2>
+<p>
+Indoor air pollution represents a significant environmental health hazard, particularly in developing regions where biomass fuels are widely used and ventilation systems are inadequate. The accumulation of chemical, biological, and radioactive pollutants within enclosed environments contributes to both acute and chronic health disorders. Implementation of improved ventilation systems, adoption of clean energy sources, and public awareness are critical measures to mitigate indoor air pollution and protect human health.
+</p>
+
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sources and Types of Water Pollution Affecting Aquatic Ecosystems</title>
+<style>
+    body{
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(to right, #eef6fb, #dceaf6);
+        margin:0;
+        padding:0;
+        line-height:1.8;
+        color:#1f2d3a;
+    }
+    .container{
+        width:85%;
+        margin:40px auto;
+        background:#ffffff;
+        padding:40px;
+        border-radius:12px;
+        box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    }
+    h1,h2,h3{
+        color:#154360;
+    }
+    h1{
+        text-align:center;
+        margin-bottom:25px;
+    }
+    h2{
+        margin-top:30px;
+        border-bottom:2px solid #d4e6f1;
+        padding-bottom:6px;
+    }
+    p{
+        text-align:justify;
+        margin-bottom:15px;
+    }
+    ul{
+        margin-left:20px;
+    }
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:20px;
+    }
+    table, th, td{
+        border:1px solid #d5d8dc;
+    }
+    th{
+        background-color:#1b4f72;
+        color:white;
+        padding:12px;
+        text-align:center;
+    }
+    td{
+        padding:12px;
+        text-align:justify;
+    }
+    tr:nth-child(even){
+        background-color:#f4f6f7;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Sources and Types of Water Pollution Affecting Rivers, Lakes, Groundwater and Marine Ecosystems</h1>
+
+<h2>Introduction</h2>
+<p>
+Water pollution refers to the deterioration of physical, chemical, and biological characteristics of water bodies due to the introduction of harmful substances or energy. Contaminants may originate from point sources (identifiable discharge outlets) or non-point sources (diffuse runoff). Pollution of rivers, lakes, groundwater, and marine ecosystems disrupts ecological balance, reduces biodiversity, and impairs water usability for drinking, agriculture, industry, and recreation.
+</p>
+
+<h2>Major Sources of Water Pollution</h2>
+
+<h3>1. Domestic Sewage</h3>
+<p>
+Untreated or partially treated municipal wastewater contains organic matter, suspended solids, nutrients (nitrates and phosphates), detergents, and pathogenic microorganisms. Discharge into rivers and lakes increases Biological Oxygen Demand (BOD) and Chemical Oxygen Demand (COD).
+</p>
+
+<h3>2. Industrial Effluents</h3>
+<p>
+Industries release toxic chemicals, heavy metals (lead, mercury, cadmium, chromium), acids, alkalis, dyes, and synthetic organic compounds into nearby water bodies. Many of these substances are persistent, bioaccumulative, and carcinogenic.
+</p>
+
+<h3>3. Agricultural Runoff</h3>
+<p>
+Surface runoff from agricultural fields carries fertilizers (NPK compounds), pesticides, herbicides, and animal wastes into rivers, lakes, and groundwater systems. This is a major non-point source of pollution.
+</p>
+
+<h3>4. Urban Runoff and Stormwater</h3>
+<p>
+Rainwater flowing over roads and urban surfaces transports oil, grease, heavy metals, plastics, and debris into aquatic ecosystems.
+</p>
+
+<h3>5. Thermal Discharge</h3>
+<p>
+Power plants and industrial cooling systems release heated water into rivers and lakes, causing thermal pollution that reduces dissolved oxygen levels.
+</p>
+
+<h3>6. Oil Spills and Marine Activities</h3>
+<p>
+Petroleum leakage during offshore drilling, tanker accidents, and shipping operations contaminates marine ecosystems with hydrocarbons.
+</p>
+
+<h3>7. Solid Waste and Plastics</h3>
+<p>
+Improper disposal of plastics and microplastics leads to persistent contamination in freshwater and marine environments.
+</p>
+
+<h2>Types of Water Pollution</h2>
+
+<h3>1. Physical Pollution</h3>
+<ul>
+<li>Suspended solids and turbidity</li>
+<li>Thermal pollution</li>
+<li>Plastic debris and microplastics</li>
+</ul>
+<p>
+These alter water clarity, temperature, and habitat conditions.
+</p>
+
+<h3>2. Chemical Pollution</h3>
+<ul>
+<li>Heavy metals (Hg, Pb, Cd)</li>
+<li>Pesticides and herbicides</li>
+<li>Acids and alkalis</li>
+<li>Petroleum hydrocarbons</li>
+<li>Nutrients (nitrates, phosphates)</li>
+</ul>
+<p>
+Chemical pollutants may be toxic, mutagenic, teratogenic, or carcinogenic.
+</p>
+
+<h3>3. Biological Pollution</h3>
+<ul>
+<li>Pathogenic bacteria (e.g., Vibrio cholerae)</li>
+<li>Viruses and protozoa</li>
+<li>Invasive aquatic species</li>
+</ul>
+<p>
+These contaminants pose significant risks to human health and aquatic biodiversity.
+</p>
+
+<h3>4. Nutrient Pollution (Eutrophication)</h3>
+<p>
+Excessive input of nitrogen and phosphorus stimulates algal blooms, leading to eutrophication. Decomposition of algal biomass reduces dissolved oxygen, causing hypoxic or anoxic conditions that result in fish mortality.
+</p>
+
+<h3>5. Radioactive Pollution</h3>
+<p>
+Release of radionuclides from nuclear power plants or medical facilities contaminates surface and groundwater, posing long-term ecological hazards.
+</p>
+
+<h2>Impact on Different Aquatic Ecosystems</h2>
+
+<h3>1. Rivers</h3>
+<p>
+Rivers are highly vulnerable due to continuous discharge of sewage and industrial waste. Increased BOD decreases dissolved oxygen (DO), leading to fish kills and biodiversity loss.
+</p>
+
+<h3>2. Lakes</h3>
+<p>
+Lakes are particularly susceptible to eutrophication because of their relatively stagnant water. Nutrient accumulation promotes excessive phytoplankton growth.
+</p>
+
+<h3>3. Groundwater</h3>
+<p>
+Leaching of nitrates, pesticides, and heavy metals through soil percolation contaminates aquifers. Groundwater pollution is persistent due to slow natural purification processes.
+</p>
+
+<h3>4. Marine Ecosystems</h3>
+<p>
+Marine pollution from oil spills, plastic debris, and nutrient runoff leads to coral reef degradation, bioaccumulation in food chains, and formation of dead zones in coastal regions.
+</p>
+
+<h2>Summary Table</h2>
+
+<table>
+<tr>
+<th>Water Body</th>
+<th>Major Sources</th>
+<th>Primary Impacts</th>
+</tr>
+<tr>
+<td>Rivers</td>
+<td>Sewage, industrial effluents</td>
+<td>High BOD, reduced DO, fish mortality</td>
+</tr>
+<tr>
+<td>Lakes</td>
+<td>Agricultural runoff</td>
+<td>Eutrophication, algal blooms</td>
+</tr>
+<tr>
+<td>Groundwater</td>
+<td>Leaching of nitrates and pesticides</td>
+<td>Drinking water contamination</td>
+</tr>
+<tr>
+<td>Marine Ecosystems</td>
+<td>Oil spills, plastics, nutrient inflow</td>
+<td>Dead zones, bioaccumulation</td>
+</tr>
+</table>
+
+<h2>Conclusion</h2>
+<p>
+Water pollution is a multifaceted environmental problem resulting from diverse anthropogenic and natural sources. Its physical, chemical, and biological manifestations adversely affect rivers, lakes, groundwater, and marine ecosystems. Effective wastewater treatment, sustainable agricultural practices, pollution control regulations, and public awareness are essential for protecting aquatic environments and ensuring long-term ecological sustainability.
+</p>
+
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Difference Between Solid Waste and Hazardous Waste and Their Environmental Impact</title>
+<style>
+    body{
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(to right, #eef5f9, #dde9f4);
+        margin:0;
+        padding:0;
+        line-height:1.8;
+        color:#1f2d3a;
+    }
+    .container{
+        width:85%;
+        margin:40px auto;
+        background:#ffffff;
+        padding:40px;
+        border-radius:12px;
+        box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    }
+    h1,h2{
+        color:#154360;
+    }
+    h1{
+        text-align:center;
+        margin-bottom:25px;
+    }
+    h2{
+        margin-top:30px;
+        border-bottom:2px solid #d4e6f1;
+        padding-bottom:6px;
+    }
+    p{
+        text-align:justify;
+        margin-bottom:15px;
+    }
+    ul{
+        margin-left:20px;
+    }
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:20px;
+    }
+    table, th, td{
+        border:1px solid #d5d8dc;
+    }
+    th{
+        background-color:#1b4f72;
+        color:white;
+        padding:12px;
+        text-align:center;
+    }
+    td{
+        padding:12px;
+        text-align:justify;
+    }
+    tr:nth-child(even){
+        background-color:#f4f6f7;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Difference Between Solid Waste and Hazardous Waste and Their Environmental Impact</h1>
+
+<h2>Introduction</h2>
+<p>
+Waste generation is an inevitable consequence of human activities including domestic consumption, industrial production, agriculture, and healthcare services. Based on composition and risk potential, wastes are broadly classified into solid waste and hazardous waste. Although both categories contribute to environmental degradation, hazardous waste poses significantly greater ecological and public health risks due to its toxic, reactive, corrosive, or flammable characteristics.
+</p>
+
+<h2>Solid Waste</h2>
+<p>
+Solid waste refers to non-liquid, non-gaseous discarded materials generated from residential, commercial, institutional, and industrial sources. It primarily includes municipal solid waste (MSW), agricultural residues, construction debris, and non-hazardous industrial refuse.
+</p>
+
+<h3>Examples</h3>
+<ul>
+<li>Food scraps and organic refuse</li>
+<li>Paper and cardboard</li>
+<li>Plastics and packaging materials</li>
+<li>Glass and metals</li>
+<li>Construction and demolition waste</li>
+</ul>
+
+<h3>Characteristics</h3>
+<ul>
+<li>Generally non-toxic in nature</li>
+<li>Biodegradable or non-biodegradable</li>
+<li>May be recyclable or compostable</li>
+<li>Managed through landfilling, incineration, recycling, or composting</li>
+</ul>
+
+<h2>Hazardous Waste</h2>
+<p>
+Hazardous waste consists of materials that pose substantial or potential threats to human health and the environment. These wastes exhibit one or more hazardous properties such as toxicity, ignitability, corrosivity, or reactivity.
+</p>
+
+<h3>Examples</h3>
+<ul>
+<li>Heavy metals (lead, mercury, cadmium)</li>
+<li>Industrial solvents and chemicals</li>
+<li>Biomedical waste</li>
+<li>Pesticides and herbicides</li>
+<li>Radioactive materials</li>
+</ul>
+
+<h3>Characteristics</h3>
+<ul>
+<li>Toxic and potentially carcinogenic</li>
+<li>Persistent and bioaccumulative</li>
+<li>Chemically reactive or explosive</li>
+<li>Require specialized treatment, storage, and disposal (TSDF facilities)</li>
+</ul>
+
+<h2>Difference Between Solid Waste and Hazardous Waste</h2>
+
+<table>
+<tr>
+<th>Basis of Comparison</th>
+<th>Solid Waste</th>
+<th>Hazardous Waste</th>
+</tr>
+<tr>
+<td>Nature</td>
+<td>Generally non-toxic and non-reactive</td>
+<td>Toxic, corrosive, flammable, or reactive</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>Households, markets, offices, construction sites</td>
+<td>Industries, laboratories, hospitals, chemical plants</td>
+</tr>
+<tr>
+<td>Risk Level</td>
+<td>Lower environmental risk (if managed properly)</td>
+<td>High environmental and health risk</td>
+</tr>
+<tr>
+<td>Disposal Method</td>
+<td>Landfills, recycling, composting</td>
+<td>Secure landfills, incineration, chemical treatment</td>
+</tr>
+<tr>
+<td>Regulation</td>
+<td>Managed under municipal waste rules</td>
+<td>Strictly regulated under hazardous waste management laws</td>
+</tr>
+</table>
+
+<h2>Environmental Impact</h2>
+
+<h3>Impact of Solid Waste</h3>
+<ul>
+<li>Land pollution due to open dumping</li>
+<li>Groundwater contamination from landfill leachate</li>
+<li>Air pollution from methane emissions during anaerobic decomposition</li>
+<li>Marine pollution due to plastic accumulation</li>
+<li>Habitat destruction and aesthetic degradation</li>
+</ul>
+
+<h3>Impact of Hazardous Waste</h3>
+<ul>
+<li>Soil contamination with heavy metals and toxic compounds</li>
+<li>Bioaccumulation and biomagnification in food chains</li>
+<li>Surface and groundwater contamination with persistent chemicals</li>
+<li>Air pollution from incineration releasing dioxins and furans</li>
+<li>Severe human health effects including cancer, neurological disorders, and organ toxicity</li>
+</ul>
+
+<h2>Conclusion</h2>
+<p>
+While both solid waste and hazardous waste contribute to environmental degradation, hazardous waste presents far greater ecological and toxicological risks due to its chemical properties. Effective waste segregation, scientific disposal methods, recycling practices, and strict regulatory enforcement are essential to minimize environmental impact and ensure sustainable waste management.
+</p>
+
+</div>
+
+</body>
+</html>
